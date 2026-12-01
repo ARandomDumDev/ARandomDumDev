@@ -1,8 +1,8 @@
 {
- "key": "8ae2594a",
+ "key": "82b26a18",
  "stars": 2,
- "contributions": 240,
- "repos": 41,
+ "contributions": 258,
+ "repos": 42,
  "followers": 1,
  "languages": [
   [
@@ -23,7 +23,7 @@
   ],
   [
    "Swift",
-   63403
+   140706
   ],
   [
    "CSS",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 18,
     "day": 1,
     "today": true
    },
@@ -132,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 5,
-  "longest": 5
+  "current": 6,
+  "longest": 6
  },
  "pins": [],
  "all": [
@@ -153,6 +153,15 @@
    "fork": false,
    "stars": 1,
    "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "Paralleli",
+   "url": "https://github.com/ARandomDumDev/Paralleli",
+   "text": "Paralleli, run Windows ARM64 natively, with JIT, thanks to WindowsiOS and Caterpillar for making the base",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
    "topics": []
   },
   {
