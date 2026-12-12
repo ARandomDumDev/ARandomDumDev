@@ -1,5 +1,5 @@
 {
- "key": "3d910b14",
+ "key": "c595dad5",
  "stars": 2,
  "contributions": 270,
  "repos": 43,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
