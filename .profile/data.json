@@ -1,8 +1,8 @@
 {
- "key": "531f0635",
+ "key": "772ffe63",
  "stars": 2,
- "contributions": 267,
- "repos": 45,
+ "contributions": 277,
+ "repos": 48,
  "followers": 1,
  "languages": [
   [
@@ -18,16 +18,16 @@
    238233
   ],
   [
+   "Rust",
+   216384
+  ],
+  [
    "Kotlin",
    193059
   ],
   [
    "Swift",
    140706
-  ],
-  [
-   "Rust",
-   33899
   ],
   [
    "CSS",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 12,
     "day": 27,
     "today": true
    },
@@ -148,12 +148,39 @@
    "topics": []
   },
   {
+   "name": "NexusArmory",
+   "url": "https://github.com/ARandomDumDev/NexusArmory",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "NexusHome",
+   "url": "https://github.com/ARandomDumDev/NexusHome",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "NexusRedstone",
+   "url": "https://github.com/ARandomDumDev/NexusRedstone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "NexusBridge",
    "url": "https://github.com/ARandomDumDev/NexusBridge",
    "text": "PumpkinMC custom modding",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Rust",
    "topics": []
   },
   {
