@@ -1,7 +1,7 @@
 {
- "key": "2adf3820",
+ "key": "8a253b72",
  "stars": 3,
- "contributions": 306,
+ "contributions": 309,
  "repos": 49,
  "followers": 1,
  "languages": [
@@ -18,12 +18,12 @@
    238233
   ],
   [
-   "Rust",
-   216384
+   "Swift",
+   216924
   ],
   [
-   "Swift",
-   194546
+   "Rust",
+   216384
   ],
   [
    "Kotlin",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 37,
+    "c": 40,
     "day": 30,
     "today": true
    },
