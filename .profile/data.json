@@ -1,8 +1,8 @@
 {
- "key": "107471bf",
- "stars": 2,
- "contributions": 269,
- "repos": 48,
+ "key": "2adf3820",
+ "stars": 3,
+ "contributions": 306,
+ "repos": 49,
  "followers": 1,
  "languages": [
   [
@@ -22,12 +22,12 @@
    216384
   ],
   [
-   "Kotlin",
-   193059
+   "Swift",
+   194546
   ],
   [
-   "Swift",
-   140706
+   "Kotlin",
+   193059
   ],
   [
    "CSS",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 37,
     "day": 30,
     "today": true
    },
@@ -136,11 +136,20 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 8
  },
  "pins": [],
  "all": [
+  {
+   "name": "RevivediOS",
+   "url": "https://github.com/ARandomDumDev/RevivediOS",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Swift",
+   "topics": []
+  },
   {
    "name": "rustcord-ios",
    "url": "https://github.com/ARandomDumDev/rustcord-ios",
